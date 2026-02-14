@@ -1,0 +1,34 @@
+{
+  "name": "brainwash",
+  "version": "0.1.0",
+  "description": "Manage OpenClaw persona context files - audit, edit, and validate your agent's identity",
+  "license": "MIT",
+  "repository": "https://github.com/klabo/brainwash",
+  "type": "module",
+  "bin": {
+    "brainwash": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "echo \"Tests coming soon\" && exit 0",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1",
+    "conf": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "openclaw",
+    "claude",
+    "persona",
+    "context",
+    "agent"
+  ]
+}
